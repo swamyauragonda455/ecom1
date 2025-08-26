@@ -1,0 +1,172 @@
+json server
+    fake rest api
+
+    .js or .json
+
+    arrys(wraped in a node module )-rest endpoints
+
+    in order to make network request angular has dedicated service known as "HttpClient"
+
+
+
+model:(service ){
+
+  structur : type alias or interface
+  validation: automatically handled by ts
+  association :(many-many relationships);
+  data: static and dynamic--observable
+          DI- dependency injection
+  data-repository: (crud operations );-observer
+
+}
+
+
+store:(feature components ,directives and pipes ){
+                DI- dependecy injection
+  store --feature component
+  store.component.html -- template
+
+}
+
+
+
+modules are blackboxes (lexical scopes);
+
+services are always referred 'shared by nature'
+
+exorts(sharable ) array can have only what the declartions(private to the module) can have
+
+
+-->flow of loading /rendereing
+
+services
+
+feature components
+
+root component
+
+
+
+mode module{
+    stormodule{
+
+       store component -product repository
+
+
+        appmodule{
+          appcomponent ---<store></store>
+        }
+
+    }
+}
+
+//as per the angular frame work three things are optional
+1.form
+2.routing
+3.ajax
+
+
+
+
+routing has 3 things
+
+A-Hashbang ?events that makes changes in the browserurl(in html kind of anchor tag)
+
+    1.router.navigateToUrl('/store)--done in component only
+    2.<button routerLink='/cart'> click here </button>
+
+B- Router tree----array of routing objects
+
+c-routing placeholder (router-outlet)
+
+
+https://github.com/ganatram/myEcom1
+
+
+novalidate-- is meant to diable the native broser validation criteria -- constraint validation api
+
+
+for form group validation we use ngForm
+
+
+
+                                              model                      component              template
+
+
+generating ui/form controls                                                                         yes
+
+
+validation criteria                                                                                 yes
+
+
+error notification                                                                                  yes
+
+custom validation --------------------no
+
+
+
+acitvateroutesnapshot doesnt work as an observable where as activateroute is an observable
+
+
+
+
+ajax error handling
+
+      local error handling - via components or via services
+
+      global error handling -interceptors
+
+
+
+the default error handling method in hhtp is" http error response"
+
+
+ajax error handling
+
+aunthentication -jwt-json webtoken
+
+
+
+web app -slower - caching                     ->pwa(progressive web app)
+                                                    anything that enhances the user experience
+                                                    caching & offline feature it offers
+
+                                                    ng add @angular/service-worker
+
+
+
+
+
+ola native app-caching!caching;
+
+
+
+
+file server-(server.js)
+  -how to serve the app
+  -how to serve the data localhost:api/products   ,localhost:api/orders
+
+
+.ts ,.html ,.css have been transpiled to single filed by command ng build during produciton called main -(some main).js
+
+
+
+
+
+
+                                        template             component           Model(service)
+
+
+  creating form control                   yes
+
+
+  applying validation criteria             yes
+
+
+  handling error notification             yes
+
+custom validation criteria
+
+
+
+**reactiveformsmodule helps to do all the works done in model--it allows or provides an advantage of custom validation

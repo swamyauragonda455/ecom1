@@ -1,0 +1,36 @@
+<!-- <div>place holder for the product table</div> -->
+
+<table>
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Name</th>
+      <th>Category</th>
+      <th>price</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of getProducts()">
+      <td>{{ p.id }}</td>
+      <td>{{ p.name }}</td>
+      <td>{{ p.category }}</td>
+      <td>{{ p.price }}</td>
+      <td>
+        <button
+          [routerLink]="['/admin/main/products/edit', p.id]"
+          class="btn btn-sm btn-warning"
+        >
+          edit
+        </button>
+
+        <button (click)="deleteProduct(p.id)" class="btn btn-sm btn-danger">
+          delete
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<button class="btn btn-primary" routerLink="/admin/main/products/create">
+  Create new product
+</button>

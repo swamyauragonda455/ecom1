@@ -1,0 +1,31 @@
+<!-- <div>place holder</div> -->
+<div class="container-fluid">
+  <div class="row">
+    <div class="col bg-dark text-white">
+      <a class="navbar-brand">Ecom3 Admin</a>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-3">
+      <button
+        routerLink="/admin/main/products"
+        class="btn btn-outline-info btn-block"
+      >
+        products
+      </button>
+      <button
+        routerLink="/admin/main/order"
+        class="btn btn-outline-info btn-block"
+      >
+        orders
+      </button>
+      <button routerLink="/" class="btn btn-outline-info btn-block">
+        logout
+      </button>
+    </div>
+
+    <div class="col-9">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
